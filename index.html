@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>POKÉDEX WEB</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header id="titulo">
+      <h1>POKÉDEX WEB</h1>
+      <p>Encontre seu Pokémon favorito!</p>
+    </header>
+    <main>
+      <section id="lado-esquerdo">
+        <input
+          type="text"
+          name="busca"
+          id="busca"
+          placeholder="nome ou número do pokémon"
+        />
+        <button id="botao-buscar">Buscar</button>
+        <p id="erro"></p>
+      </section>
+
+      <section id="lado-direito">
+        <img id="pokemon-imagem" src="" alt="" />
+        <p id="nome-pokemon"></p>
+        <div id="area-tipos"></div>
+      </section>
+    </main>
+  </body>
+</html>

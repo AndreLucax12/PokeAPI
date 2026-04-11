@@ -1,0 +1,122 @@
+main {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  max-width: 800px;
+  gap: 20px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #310606, #9c0000);
+}
+#titulo {
+  text-align: center;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: white;
+}
+
+#lado-esquerdo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  height: 500px;
+  gap: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+#lado-direito {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #3a3a3a;
+  border-radius: 10px;
+  height: 500px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+#busca {
+  background-color: #bcbbbb;
+  width: 80%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+#botao-buscar {
+  width: 80%;
+  padding: 10px;
+  border-radius: 8px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 12px;
+  background-color: #8b0000;
+  border: 2px solid #cc0000;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+#pokemon-imagem {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 20px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+#nome-pokemon {
+  font-size: 24px;
+  font-weight: bold;
+  text-transform: capitalize;
+  margin-bottom: 10px;
+  color: white;
+}
+
+#area-tipos {
+  display: flex;
+  gap: 10px;
+}
+
+#area-tipos p {
+  padding: 5px 12px;
+  border-radius: 20px;
+  text-transform: capitalize;
+  background-color: #fd4b4b;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+#pokemon-imagem[src=""] {
+  display: none;
+}
+
+#erro {
+  background-color: black;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+  width: 80%;
+}
+#erro:empty {
+  background-color: transparent;
+  padding: 0;
+}
